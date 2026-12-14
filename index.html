@@ -10,96 +10,126 @@
 <body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
 
   <!-- CABECERA -->
-  <header class="bg-slate-900 text-white">
-    <div class="max-w-5xl mx-auto px-4 py-5">
-      <a href="index.html" class="font-bold text-lg">
-        TXIRBIL <span class="text-amber-400">Taller Conectado</span>
-      </a>
-      <p class="text-sm text-slate-300 mt-1">Proyecto de Oihan Quintas García</p>
+  <header class="sticky top-0 z-50 bg-slate-900 text-white shadow-lg">
+    <div class="max-w-5xl mx-auto px-4 py-4">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <a href="index.html" class="font-bold text-lg">
+            TXIRBIL <span class="text-amber-400">Taller Conectado</span>
+          </a>
+          <p class="text-sm text-slate-300 mt-1">Proyecto de Oihan Quintas García</p>
+        </div>
+
+        <nav aria-label="Menú principal"
+             class="flex flex-wrap gap-x-4 gap-y-2 text-sm font-bold">
+          <a href="index.html" class="text-amber-400">Inicio</a>
+          <a href="nube.html" class="hover:text-amber-400">La nube</a>
+          <a href="partes.html" class="hover:text-amber-400">Partes</a>
+          <a href="maquina.html" class="hover:text-amber-400">Máquina conectada</a>
+          <a href="tecnologias.html" class="hover:text-amber-400">Tecnologías</a>
+          <a href="propuesta.html" class="hover:text-amber-400">Propuesta</a>
+        </nav>
+      </div>
     </div>
   </header>
 
   <!-- PORTADA -->
   <main class="flex-1">
-    <section class="bg-slate-100 border-b border-slate-200">
+    <section id="inicio" class="bg-slate-100 border-b border-slate-200">
       <div class="max-w-5xl mx-auto px-4 py-12 sm:py-16">
         <p class="uppercase tracking-widest text-sm font-bold text-amber-600">
           Mecanizado de precisión · Bizkaia
         </p>
         <h1 class="text-4xl sm:text-5xl font-bold text-slate-900 mt-3">
-          Bienvenido al taller conectado de TXIRBIL
+          Piezas precisas. Procesos fiables. Resultados que cumplen.
         </h1>
         <p class="mt-5 text-lg sm:text-xl text-slate-600 max-w-3xl">
-          Una web para aprender cómo la nube y las tecnologías digitales ayudan
-          a fabricar mejor, trabajar con menos errores y cuidar las máquinas.
+          En TXIRBIL mecanizamos piezas a plano para fabricantes que necesitan
+          precisión, trazabilidad y una respuesta técnica cercana.
         </p>
+        <a href="#contacto"
+           class="inline-block mt-7 bg-amber-500 hover:bg-amber-600 text-slate-900 font-bold px-6 py-3 rounded-lg">
+          Solicitar presupuesto
+        </a>
       </div>
     </section>
 
-    <section class="max-w-5xl mx-auto px-4 py-10 sm:py-14">
-      <div class="grid gap-8 md:grid-cols-2 md:items-start">
-        <div>
-          <h2 class="text-2xl font-bold text-slate-900">¿Qué es TXIRBIL?</h2>
-          <p class="mt-3 text-slate-600 leading-relaxed">
-            TXIRBIL Mecanizados S.L. es una empresa ficticia de mecanizado de
-            precisión. Fabrica piezas a plano para sectores como el eólico,
-            el ferroviario y el aeronáutico.
-          </p>
-          <p class="mt-3 text-slate-600 leading-relaxed">
-            En este proyecto veremos cómo se puede digitalizar un taller:
-            guardar los partes en la nube, leer los datos de las máquinas y
-            detectar problemas antes de que provoquen una avería.
-          </p>
-        </div>
-
-        <div class="bg-slate-900 text-white rounded-xl p-6 shadow-lg">
-          <p class="text-sm uppercase tracking-widest text-amber-400 font-bold">
-            El reto
-          </p>
-          <p class="mt-3 text-lg leading-relaxed">
-            El 3 de noviembre de 2026, el torno TC-02 se averió. La pregunta
-            es: <strong>¿podríamos haberlo evitado mirando los datos?</strong>
-          </p>
-        </div>
-      </div>
+    <section id="quienes-somos" class="max-w-5xl mx-auto px-4 py-10 sm:py-14">
+      <p class="text-sm uppercase tracking-widest text-amber-600 font-bold">
+        Quiénes somos
+      </p>
+      <h2 class="text-3xl font-bold text-slate-900 mt-2">
+        Tecnología de mecanizado y conocimiento del taller
+      </h2>
+      <p class="mt-5 text-lg text-slate-600 leading-relaxed max-w-3xl">
+        TXIRBIL Mecanizados S.L. es un taller de mecanizado de precisión de
+        Bizkaia. Nuestro equipo de 34 personas trabaja con una visión común:
+        transformar planos y requisitos técnicos en piezas fiables.
+      </p>
+      <p class="mt-4 text-slate-600 leading-relaxed max-w-3xl">
+        Combinamos experiencia industrial, máquinas CNC y seguimiento del
+        proceso para responder con rigor a cada pedido. Nos implicamos desde
+        la revisión del plano hasta la entrega, cuidando las cotas, los
+        materiales y los tiempos acordados.
+      </p>
     </section>
 
     <section class="bg-slate-100 border-y border-slate-200">
       <div class="max-w-5xl mx-auto px-4 py-10 sm:py-14">
-        <h2 class="text-2xl font-bold text-slate-900">Qué encontrarás en la web</h2>
-        <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <p class="text-sm uppercase tracking-widest text-amber-600 font-bold">
+          Qué fabricamos
+        </p>
+        <h2 class="text-3xl font-bold text-slate-900 mt-2">
+          Mecanizado adaptable a cada plano y volumen
+        </h2>
+        <p class="mt-5 text-slate-600 leading-relaxed max-w-3xl">
+          Fabricamos piezas a plano mediante mecanizado CNC, torneado y fresado.
+          Atendemos prototipos, piezas unitarias y series, ajustando el proceso
+          a la geometría, la tolerancia y el acabado requerido.
+        </p>
+
+        <div class="mt-7 grid gap-4 sm:grid-cols-2">
           <article class="bg-white border border-slate-200 rounded-lg p-5">
-            <p class="text-amber-600 font-bold">01</p>
-            <h3 class="font-bold text-lg mt-2">La nube</h3>
-            <p class="mt-2 text-sm text-slate-600">
-              Qué es y cómo ayuda a guardar y compartir información.
+            <h3 class="font-bold text-lg text-slate-900">Procesos principales</h3>
+            <p class="mt-2 text-slate-600">
+              Mecanizado CNC, torneado, fresado, preparación de prototipos y
+              fabricación de series según especificación.
             </p>
           </article>
-
           <article class="bg-white border border-slate-200 rounded-lg p-5">
-            <p class="text-amber-600 font-bold">02</p>
-            <h3 class="font-bold text-lg mt-2">Partes digitales</h3>
-            <p class="mt-2 text-sm text-slate-600">
-              Formularios, códigos QR y una tabla con los últimos partes.
-            </p>
-          </article>
-
-          <article class="bg-white border border-slate-200 rounded-lg p-5">
-            <p class="text-amber-600 font-bold">03</p>
-            <h3 class="font-bold text-lg mt-2">Máquinas conectadas</h3>
-            <p class="mt-2 text-sm text-slate-600">
-              Datos de sensores, gráficos y señales de aviso.
-            </p>
-          </article>
-
-          <article class="bg-white border border-slate-200 rounded-lg p-5">
-            <p class="text-amber-600 font-bold">04</p>
-            <h3 class="font-bold text-lg mt-2">Propuesta</h3>
-            <p class="mt-2 text-sm text-slate-600">
-              Tecnologías recomendadas para mejorar el taller.
+            <h3 class="font-bold text-lg text-slate-900">Materiales</h3>
+            <p class="mt-2 text-slate-600">
+              Acero, acero inoxidable, aluminio y otros materiales metálicos
+              según el plano, el uso final y las condiciones de trabajo.
             </p>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="max-w-5xl mx-auto px-4 py-10 sm:py-14">
+      <p class="text-sm uppercase tracking-widest text-amber-600 font-bold">
+        Sectores y contacto
+      </p>
+      <h2 class="text-3xl font-bold text-slate-900 mt-2">
+        Soluciones para sectores donde la precisión importa
+      </h2>
+      <p class="mt-5 text-slate-600 leading-relaxed max-w-3xl">
+        Trabajamos para la automoción, la energía, la aeronáutica y el sector
+        de bienes de equipo. Cada industria tiene requisitos distintos; por eso
+        revisamos el plano, el material, la tolerancia y el volumen antes de
+        definir el proceso de fabricación.
+      </p>
+
+      <div class="mt-8 bg-slate-900 text-white rounded-xl p-6 sm:p-8">
+        <h3 class="text-2xl font-bold">¿Tienes una pieza en proyecto?</h3>
+        <p class="mt-3 text-slate-300 leading-relaxed max-w-2xl">
+          Envía tus planos y especificaciones. Revisaremos la información para
+          proponerte el proceso más adecuado y preparar un presupuesto claro.
+        </p>
+        <p class="mt-6 text-amber-400 font-bold">
+          Envía tus planos y especificaciones por el canal de contacto habitual.
+        </p>
       </div>
     </section>
   </main>
