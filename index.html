@@ -3,29 +3,105 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TXIRBIL Taller Conectado</title>
+  <title>Oihan Quintas García · TXIRBIL Taller Conectado</title>
   <!-- Tailwind CSS (estilos) desde la nube (CDN) -->
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
 </head>
 <body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
 
-  <!-- CABECERA Y MENÚ (Sprint 1: añadid aquí los enlaces a vuestras páginas) -->
+  <!-- CABECERA -->
   <header class="bg-slate-900 text-white">
-    <div class="max-w-5xl mx-auto px-4 py-4 flex items-center justify-between">
-      <a href="index.html" class="font-bold text-lg">TXIRBIL <span class="text-amber-400">Taller Conectado</span></a>
-      <nav class="text-sm text-slate-300">Menú en construcción</nav>
+    <div class="max-w-5xl mx-auto px-4 py-5">
+      <a href="index.html" class="font-bold text-lg">
+        TXIRBIL <span class="text-amber-400">Taller Conectado</span>
+      </a>
+      <p class="text-sm text-slate-300 mt-1">Proyecto de Oihan Quintas García</p>
     </div>
   </header>
 
-  <!-- CONTENIDO PROVISIONAL (Sprint 1: sustituidlo por vuestra portada) -->
-  <main class="flex-1 max-w-5xl mx-auto px-4 py-16">
-    <p class="uppercase tracking-widest text-sm text-slate-500">Mecanizado de precisión desde 1994</p>
-    <h1 class="text-4xl font-bold mt-2">Bienvenido al taller conectado de TXIRBIL</h1>
-    <p class="mt-4 text-lg text-slate-600 max-w-2xl">
-      Esta web mostrará cómo la nube y las tecnologías digitales ayudan a un taller de mecanizado:
-      partes de trabajo digitales, máquinas conectadas y propuestas de mejora.
-    </p>
-    <p class="mt-8 text-xs text-slate-400">Página provisional de la plantilla de clase.</p>
+  <!-- PORTADA -->
+  <main class="flex-1">
+    <section class="bg-slate-100 border-b border-slate-200">
+      <div class="max-w-5xl mx-auto px-4 py-12 sm:py-16">
+        <p class="uppercase tracking-widest text-sm font-bold text-amber-600">
+          Mecanizado de precisión · Bizkaia
+        </p>
+        <h1 class="text-4xl sm:text-5xl font-bold text-slate-900 mt-3">
+          Bienvenido al taller conectado de TXIRBIL
+        </h1>
+        <p class="mt-5 text-lg sm:text-xl text-slate-600 max-w-3xl">
+          Una web para aprender cómo la nube y las tecnologías digitales ayudan
+          a fabricar mejor, trabajar con menos errores y cuidar las máquinas.
+        </p>
+      </div>
+    </section>
+
+    <section class="max-w-5xl mx-auto px-4 py-10 sm:py-14">
+      <div class="grid gap-8 md:grid-cols-2 md:items-start">
+        <div>
+          <h2 class="text-2xl font-bold text-slate-900">¿Qué es TXIRBIL?</h2>
+          <p class="mt-3 text-slate-600 leading-relaxed">
+            TXIRBIL Mecanizados S.L. es una empresa ficticia de mecanizado de
+            precisión. Fabrica piezas a plano para sectores como el eólico,
+            el ferroviario y el aeronáutico.
+          </p>
+          <p class="mt-3 text-slate-600 leading-relaxed">
+            En este proyecto veremos cómo se puede digitalizar un taller:
+            guardar los partes en la nube, leer los datos de las máquinas y
+            detectar problemas antes de que provoquen una avería.
+          </p>
+        </div>
+
+        <div class="bg-slate-900 text-white rounded-xl p-6 shadow-lg">
+          <p class="text-sm uppercase tracking-widest text-amber-400 font-bold">
+            El reto
+          </p>
+          <p class="mt-3 text-lg leading-relaxed">
+            El 3 de noviembre de 2026, el torno TC-02 se averió. La pregunta
+            es: <strong>¿podríamos haberlo evitado mirando los datos?</strong>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-slate-100 border-y border-slate-200">
+      <div class="max-w-5xl mx-auto px-4 py-10 sm:py-14">
+        <h2 class="text-2xl font-bold text-slate-900">Qué encontrarás en la web</h2>
+        <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <article class="bg-white border border-slate-200 rounded-lg p-5">
+            <p class="text-amber-600 font-bold">01</p>
+            <h3 class="font-bold text-lg mt-2">La nube</h3>
+            <p class="mt-2 text-sm text-slate-600">
+              Qué es y cómo ayuda a guardar y compartir información.
+            </p>
+          </article>
+
+          <article class="bg-white border border-slate-200 rounded-lg p-5">
+            <p class="text-amber-600 font-bold">02</p>
+            <h3 class="font-bold text-lg mt-2">Partes digitales</h3>
+            <p class="mt-2 text-sm text-slate-600">
+              Formularios, códigos QR y una tabla con los últimos partes.
+            </p>
+          </article>
+
+          <article class="bg-white border border-slate-200 rounded-lg p-5">
+            <p class="text-amber-600 font-bold">03</p>
+            <h3 class="font-bold text-lg mt-2">Máquinas conectadas</h3>
+            <p class="mt-2 text-sm text-slate-600">
+              Datos de sensores, gráficos y señales de aviso.
+            </p>
+          </article>
+
+          <article class="bg-white border border-slate-200 rounded-lg p-5">
+            <p class="text-amber-600 font-bold">04</p>
+            <h3 class="font-bold text-lg mt-2">Propuesta</h3>
+            <p class="mt-2 text-sm text-slate-600">
+              Tecnologías recomendadas para mejorar el taller.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="bg-slate-900 text-slate-400 text-xs text-center py-6">
