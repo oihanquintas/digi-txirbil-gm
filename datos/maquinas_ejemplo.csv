@@ -1,0 +1,5 @@
+Nombre de la máquina,Tipo/Modelo,Estado,Ejes/Capacidad,Precio/hora (€),Descripción,Imagen
+Haas ST-20Y,Torno CNC multitarea,Conectada,2 ejes + eje Y + herramienta motorizada,65,Torno CNC para piezas cilíndricas con mecanizado lateral y perforación.,img/maquina-cnc.svg
+Mazak INTEGREX i-200,Torno-fresadora multitarea,Activa,5 ejes simultáneos + cabezal B,78,Centro multitarea para torneado y fresado de piezas complejas.,img/maquina-cnc.svg
+DMG MORI DMC 1035 V,Centro de mecanizado vertical,Disponible,3 ejes + mesa 1035 x 560 mm,55,Centro vertical para fresado de piezas de tamaño medio.,img/maquina-cnc.svg
+Hermle C 32 U,Centro de mecanizado 5 ejes,En mantenimiento,5 ejes simultáneos + mesa de 320 mm,95,Centro de alta precisión para geometrías complejas y acabados exigentes.,img/maquina-cnc.svg
