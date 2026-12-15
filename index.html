@@ -6,6 +6,8 @@
   <title>Oihan Quintas García · TXIRBIL Taller Conectado</title>
   <!-- Tailwind CSS (estilos) desde la nube (CDN) -->
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <!-- Papa Parse (leer CSV) desde la nube (CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
 </head>
 <body class="bg-slate-50 text-slate-800 min-h-screen flex flex-col">
 
@@ -107,6 +109,29 @@
       </div>
     </section>
 
+    <section id="nuestras-maquinas"
+             class="max-w-5xl mx-auto px-4 py-10 sm:py-14">
+      <p class="text-sm uppercase tracking-widest text-amber-600 font-bold">
+        Parque de máquinas
+      </p>
+      <h2 class="text-3xl font-bold text-slate-900 mt-2">
+        Nuestras máquinas
+      </h2>
+      <p class="mt-5 text-slate-600 leading-relaxed max-w-3xl">
+        Cada máquina está preparada para un tipo de trabajo distinto. Aquí
+        puedes ver el parque que usamos en el taller.
+      </p>
+
+      <p id="mensaje-maquinas"
+         class="mt-7 text-slate-600"
+         role="status">
+        Cargando máquinas...
+      </p>
+      <div id="lista-maquinas"
+           class="mt-7 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      </div>
+    </section>
+
     <section id="contacto" class="max-w-5xl mx-auto px-4 py-10 sm:py-14">
       <p class="text-sm uppercase tracking-widest text-amber-600 font-bold">
         Sectores y contacto
@@ -137,5 +162,8 @@
   <footer class="bg-slate-900 text-slate-400 text-xs text-center py-6">
     TXIRBIL Mecanizados S.L. · Empresa ficticia con fines educativos
   </footer>
+
+  <!-- Código para leer el CSV y crear las tarjetas -->
+  <script src="js/maquinas.js"></script>
 </body>
 </html>
